@@ -1,0 +1,9 @@
+{
+  "uuid": "glass-media-island@nevzgo",
+  "name": "Glass Media Island",
+  "description": "An animated top-panel media island with artwork, playback controls, and a vinyl mode.",
+  "url": "https://github.com",
+  "shell-version": ["46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.glass-media-island",
+  "version": 1
+}

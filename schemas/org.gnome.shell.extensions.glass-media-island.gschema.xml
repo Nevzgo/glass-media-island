@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.glass-media-island" path="/org/gnome/shell/extensions/glass-media-island/">
+    <key name="display-mode" type="s">
+      <choices><choice value="fullsize"/><choice value="compact"/><choice value="side_expand"/></choices>
+      <default>'fullsize'</default>
+      <summary>Display mode</summary>
+    </key>
+    <key name="panel-position" type="s">
+      <choices><choice value="left"/><choice value="center"/><choice value="right"/></choices>
+      <default>'center'</default>
+      <summary>Top panel position</summary>
+    </key>
+    <key name="pill-width" type="i">
+      <range min="140" max="300"/>
+      <default>154</default>
+      <summary>Compact pill width</summary>
+      <description>Width of the top-panel pill in logical pixels. The built-in fit is 220 × (pill height / 40), clamped between 150 and 280.</description>
+    </key>
+    <key name="expanded-width" type="i">
+      <range min="240" max="640"/>
+      <default>360</default>
+      <summary>Expanded width</summary>
+    </key>
+    <key name="expanded-height" type="i">
+      <range min="430" max="760"/>
+      <default>760</default>
+      <summary>Maximum full-size height</summary>
+    </key>
+    <key name="expanded-corner-radius" type="i">
+      <range min="1" max="64"/>
+      <default>24</default>
+      <summary>Expanded corner radius</summary>
+    </key>
+    <key name="popup-spacing" type="i">
+      <range min="0" max="32"/>
+      <default>20</default>
+      <summary>Full-size card outer padding</summary>
+    </key>
+    <key name="popup-card-gap" type="i">
+      <range min="0" max="32"/>
+      <default>14</default>
+      <summary>Gap between artwork and controls</summary>
+    </key>
+    <key name="side-show-track-info" type="b">
+      <default>true</default>
+      <summary>Show track information in side expansion mode</summary>
+      <description>Turning this off replaces the panel pill with a rotating vinyl disc.</description>
+    </key>
+    <key name="material" type="s">
+      <choices>
+        <choice value="liquid_glass"/><choice value="acrylic"/><choice value="mica_like"/>
+        <choice value="transparent"/><choice value="transparent_borderless"/>
+      </choices>
+      <default>'liquid_glass'</default>
+      <summary>Surface material</summary>
+    </key>
+    <key name="appearance" type="s">
+      <choices><choice value="system"/><choice value="dark"/><choice value="light"/></choices>
+      <default>'system'</default>
+      <summary>Color scheme</summary>
+    </key>
+    <key name="album-tint" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.72</default>
+      <summary>Album color intensity</summary>
+    </key>
+    <key name="pointer-light" type="b">
+      <default>true</default>
+      <summary>Pointer light</summary>
+    </key>
+    <key name="feedback-animation" type="b">
+      <default>true</default>
+      <summary>Click ripples</summary>
+    </key>
+    <key name="comet-glow" type="b">
+      <default>true</default>
+      <summary>Progress comet glow</summary>
+    </key>
+    <key name="progress-style" type="s">
+      <choices>
+        <choice value="comet"/>
+        <choice value="spindle"/>
+        <choice value="wave"/>
+        <choice value="pulse"/>
+        <choice value="shimmer"/>
+        <choice value="minimal"/>
+      </choices>
+      <default>'comet'</default>
+      <summary>Progress bar style</summary>
+      <description>Reference helical comet, spindle comet, aurora wave, breathing pulse, liquid shimmer, or a clean glass capsule.</description>
+    </key>
+    <key name="animation-speed" type="i">
+      <range min="25" max="250"/>
+      <default>100</default>
+      <summary>Animation speed</summary>
+    </key>
+    <key name="elastic-animation" type="b">
+      <default>true</default>
+      <summary>Elastic popup motion</summary>
+    </key>
+    <key name="close-animation" type="s">
+      <choices>
+        <choice value="elastic"/>
+        <choice value="smooth"/>
+        <choice value="linear"/>
+      </choices>
+      <default>'elastic'</default>
+      <summary>Close animation style</summary>
+      <description>Elastic rebound, critically damped smooth settle, or a snappy linear collapse.</description>
+    </key>
+    <key name="post-landing-swell" type="b">
+      <default>false</default>
+      <summary>Post-landing pill swell</summary>
+      <description>Bounce the compact pill upward after the popup finishes closing.</description>
+    </key>
+    <key name="hover-scale" type="d">
+      <range min="1.0" max="1.2"/>
+      <default>1.06</default>
+      <summary>Hover scale</summary>
+    </key>
+    <key name="hover-lerp-speed" type="d">
+      <range min="4.0" max="80.0"/>
+      <default>28.0</default>
+      <summary>Hover response</summary>
+    </key>
+    <key name="hide-when-inactive" type="b">
+      <default>true</default>
+      <summary>Hide when no player is active</summary>
+    </key>
+    <key name="show-paused" type="b">
+      <default>true</default>
+      <summary>Show paused players</summary>
+    </key>
+    <key name="download-artwork" type="b">
+      <default>true</default>
+      <summary>Download HTTPS artwork</summary>
+    </key>
+    <key name="lyrics-enabled" type="b">
+      <default>true</default>
+      <summary>Click artwork to show lyrics from LRCLIB</summary>
+    </key>
+    <key name="cava-enabled" type="b">
+      <default>false</default>
+      <summary>Show the CAVA audio visualizer during playback</summary>
+    </key>
+    <key name="cava-bars" type="i">
+      <range min="8" max="32"/>
+      <default>16</default>
+      <summary>Number of frequency bars</summary>
+    </key>
+    <key name="cava-sensitivity" type="i">
+      <range min="25" max="200"/>
+      <default>100</default>
+      <summary>Visualizer sensitivity in percent</summary>
+    </key>
+    <key name="cava-smoothing" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.65</default>
+      <summary>Visualizer smoothing</summary>
+    </key>
+    <key name="cava-placement" type="s">
+      <choices><choice value="pill"/><choice value="card"/><choice value="both"/></choices>
+      <default>'pill'</default>
+      <summary>Visualizer placement</summary>
+    </key>
+    <key name="liquid-blur-radius" type="d">
+      <range min="0.0" max="30.0"/>
+      <default>5.04</default>
+      <summary>Liquid glass blur radius</summary>
+    </key>
+    <key name="acrylic-blur-radius" type="d">
+      <range min="0.0" max="60.0"/>
+      <default>18.0</default>
+      <summary>Acrylic blur radius</summary>
+    </key>
+    <key name="refraction-strength" type="d">
+      <range min="0.0" max="2.5"/>
+      <default>1.0</default>
+      <summary>Liquid lens refraction</summary>
+    </key>
+    <key name="chromatic-dispersion" type="d">
+      <range min="0.0" max="3.0"/>
+      <default>0.55</default>
+      <summary>Chromatic dispersion</summary>
+    </key>
+    <key name="caustic-enabled" type="b">
+      <default>true</default>
+      <summary>Light caustic under the playback card</summary>
+    </key>
+    <key name="wash-direction" type="s">
+      <choices><choice value="bottom-up"/><choice value="top-down"/><choice value="uniform"/></choices>
+      <default>'bottom-up'</default>
+      <summary>Album wash direction</summary>
+    </key>
+    <key name="shell-wash-opacity-dark" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.72</default>
+      <summary>Dark shell album wash</summary>
+    </key>
+    <key name="shell-wash-opacity-light" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.88</default>
+      <summary>Light shell album wash</summary>
+    </key>
+    <key name="card-wash-opacity-dark" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.30</default>
+      <summary>Dark playback-card album wash</summary>
+    </key>
+    <key name="card-wash-opacity-light" type="d">
+      <range min="0.0" max="1.0"/>
+      <default>0.36</default>
+      <summary>Light playback-card album wash</summary>
+    </key>
+    <key name="rim-brightness" type="d">
+      <range min="0.0" max="2.0"/>
+      <default>1.0</default>
+      <summary>Glass rim brightness</summary>
+    </key>
+    <key name="fresnel-opacity" type="d">
+      <range min="0.0" max="2.0"/>
+      <default>1.0</default>
+      <summary>Fresnel edge opacity</summary>
+    </key>
+    <key name="cover-corner-radius" type="i">
+      <range min="0" max="64"/>
+      <default>0</default>
+      <summary>Cover corner radius</summary>
+      <description>Zero keeps the built-in cover radius. Any other value overrides it.</description>
+    </key>
+    <key name="card-corner-radius" type="i">
+      <range min="0" max="64"/>
+      <default>0</default>
+      <summary>Playback card corner radius</summary>
+      <description>Zero keeps the card on the shell corner radius. Any other value overrides it.</description>
+    </key>
+    <key name="vinyl-mode" type="b">
+      <default>false</default>
+      <summary>Force the vinyl disc pill</summary>
+      <description>Shows the rotating disc even when side expansion would otherwise show track text. Side expansion with track info hidden still uses the disc.</description>
+    </key>
+    <key name="track-thickness" type="d">
+      <range min="2.0" max="12.0"/>
+      <default>4.8</default>
+      <summary>Progress track thickness</summary>
+    </key>
+    <key name="comet-tail-length" type="i">
+      <range min="40" max="320"/>
+      <default>190</default>
+      <summary>Comet tail length</summary>
+    </key>
+    <key name="comet-glow-intensity" type="d">
+      <range min="0.0" max="2.5"/>
+      <default>1.0</default>
+      <summary>Comet glow intensity</summary>
+    </key>
+    <key name="custom-accent-enabled" type="b">
+      <default>false</default>
+      <summary>Use a custom accent color</summary>
+    </key>
+    <key name="custom-accent-color" type="s">
+      <default>'#4f7de8'</default>
+      <summary>Custom accent color</summary>
+    </key>
+    <key name="title-font-size" type="i">
+      <range min="11" max="26"/>
+      <default>16</default>
+      <summary>Popup title font size</summary>
+    </key>
+    <key name="artist-font-size" type="i">
+      <range min="9" max="22"/>
+      <default>13</default>
+      <summary>Popup artist font size</summary>
+    </key>
+    <key name="pill-height" type="i">
+      <range min="22" max="44"/>
+      <default>28</default>
+      <summary>Compact pill height</summary>
+    </key>
+    <key name="panel-top-gap" type="i">
+      <range min="0" max="48"/>
+      <default>8</default>
+      <summary>Gap below the top panel</summary>
+    </key>
+    <key name="hover-light-intensity" type="d">
+      <range min="0.0" max="2.5"/>
+      <default>1.0</default>
+      <summary>Pointer highlight intensity</summary>
+    </key>
+    <key name="ripple-intensity" type="d">
+      <range min="0.0" max="2.5"/>
+      <default>1.0</default>
+      <summary>Click ripple intensity</summary>
+    </key>
+    <key name="incident-light-intensity" type="d">
+      <range min="0.0" max="2.5"/>
+      <default>1.0</default>
+      <summary>Transport incident light</summary>
+    </key>
+    <key name="spring-stiffness" type="d">
+      <range min="150.0" max="1200.0"/>
+      <default>520.0</default>
+      <summary>Popup spring stiffness</summary>
+    </key>
+    <key name="spring-damping" type="d">
+      <range min="8.0" max="60.0"/>
+      <default>24.2</default>
+      <summary>Popup spring damping</summary>
+    </key>
+  </schema>
+</schemalist>

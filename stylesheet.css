@@ -1,0 +1,141 @@
+.glass-media-slot {
+    margin: 0 5px;
+}
+
+.glass-media-pill {
+    padding: 0;
+    border: 0;
+    border-radius: 10px;
+    color: #f7f8fc;
+    background: transparent;
+    box-shadow: none;
+}
+
+.glass-media-pill:focus {
+    box-shadow: inset 0 0 0 1px rgba(121, 178, 255, 0.95);
+}
+
+.glass-media-pill:hover,
+.glass-media-pill:active,
+.glass-media-backdrop,
+.glass-media-popup,
+.glass-media-popup:focus,
+.glass-media-popup:focus-visible,
+.glass-media-popup:focus-within,
+.glass-media-popup:hover,
+.glass-media-popup:active,
+.glass-media-popup *,
+.glass-media-popup *:focus,
+.glass-media-popup *:focus-visible,
+.glass-media-popup *:focus-within,
+.glass-media-popup *:hover,
+.glass-media-popup *:active,
+.glass-media-control-btn,
+.glass-media-control-btn:focus,
+.glass-media-control-btn:focus-visible,
+.glass-media-control-btn:focus-within,
+.glass-media-control-btn:hover,
+.glass-media-control-btn:active,
+.glass-media-control-btn *,
+.glass-media-control-btn *:focus,
+.glass-media-control-btn *:focus-visible,
+.glass-media-control-btn *:focus-within,
+.glass-media-control-btn *:hover,
+.glass-media-control-btn *:active,
+.glass-media-progress-hit,
+.glass-media-progress-hit:focus,
+.glass-media-progress-hit:focus-visible,
+.glass-media-progress-hit:focus-within,
+.glass-media-progress-hit:hover,
+.glass-media-progress-hit:active,
+.glass-media-progress-hit *,
+.glass-media-progress-hit *:focus,
+.glass-media-progress-hit *:focus-visible,
+.glass-media-progress-hit *:focus-within,
+.glass-media-progress-hit *:hover,
+.glass-media-progress-hit *:active {
+    outline: none !important;
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    background-gradient-direction: none !important;
+    box-shadow: none !important;
+    border: none !important;
+    border-image: none !important;
+}
+
+.glass-media-pill:hover,
+.glass-media-pill:active,
+.glass-media-control-btn,
+.glass-media-control-btn:hover,
+.glass-media-control-btn:active,
+.glass-media-control-btn *,
+.glass-media-progress-hit,
+.glass-media-progress-hit * {
+    padding: 0 !important;
+}
+
+.glass-media-pill-title,
+.glass-media-pill-artist,
+.glass-media-time {
+    font-family: Adwaita Sans, Cantarell, Sans-Serif;
+}
+
+.glass-media-pill-title {
+    font-size: 10px;
+    font-weight: bold;
+    color: rgba(255, 255, 255, 0.949);
+}
+
+.glass-media-pill-artist {
+    font-size: 8.5px;
+    color: rgba(255, 255, 255, 0.722);
+}
+
+.glass-media-pill.glass-media-light {
+    color: #18181c;
+}
+
+.glass-media-pill.glass-media-light .glass-media-pill-title {
+    color: rgba(24, 24, 27, 0.949);
+}
+
+.glass-media-pill.glass-media-light .glass-media-pill-artist {
+    color: rgba(28, 28, 32, 0.722);
+}
+
+.glass-media-popup {
+    color: #ffffff;
+}
+
+.glass-media-drawer {
+    color: #f7f8fc;
+}
+
+.glass-media-popup.glass-media-light {
+    color: #000000;
+}
+
+.glass-media-time {
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.784);
+}
+
+.glass-media-light .glass-media-time {
+    color: rgba(0, 0, 0, 0.784);
+}
+
+.glass-media-popup .glass-media-lyric {
+    padding: 2px 6px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.glass-media-popup .glass-media-lyric:hover {
+    background-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+.glass-media-popup.glass-media-light .glass-media-lyric:hover {
+    background-color: rgba(16, 18, 22, 0.08) !important;
+}
+
